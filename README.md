@@ -49,8 +49,8 @@
 | Merged | `assafelovic/gpt-researcher` (31.3k stars) | [#1802](https://github.com/assafelovic/gpt-researcher/pull/1802) | Keep oversized deep-research context from collapsing to empty |
 | Merged | `Yuan1z0825/nature-skills` (57.9k stars) | [#68](https://github.com/Yuan1z0825/nature-skills/pull/68) | Add direct Claude Code plugin install path |
 | Merged | `wanshuiyin/Auto-claude-code-research-in-sleep` (21.2k stars) | [#291](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/pull/291) | Improve Codex MCP large payload handling |
-| In review | `vllm-project/vllm` (99.3k stars) | [#45494](https://github.com/vllm-project/vllm/pull/45494) | Clarify NIXL KV transfer stats semantics |
-| In review | `lobehub/lobehub` (86.8k stars) | [#15820](https://github.com/lobehub/lobehub/pull/15820) | Infer custom embedding model types |
+| In review | `vllm-project/vllm` (99.4k stars) | [#45494](https://github.com/vllm-project/vllm/pull/45494) | Clarify NIXL KV transfer stats semantics |
+| In review | `lobehub/lobehub` (86.9k stars) | [#15820](https://github.com/lobehub/lobehub/pull/15820) | Infer custom embedding model types |
 | Closed | `Fission-AI/OpenSpec` (77.6k stars) | [#1186](https://github.com/Fission-AI/OpenSpec/pull/1186) | Support workspace planning homes and nested delta specs |
 
 <!-- OSS_CONTRIBUTIONS:END -->
