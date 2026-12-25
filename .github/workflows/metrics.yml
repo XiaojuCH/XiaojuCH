@@ -112,11 +112,11 @@ jobs:
               word-break: break-word !important;
             }
           extras_js: |
-            const maxLines = 2;
-            const maxHeight = 18 * maxLines + 6;
-            const segmenter = typeof Intl !== "undefined" && Intl.Segmenter
-              ? new Intl.Segmenter(undefined, { granularity: "grapheme" })
-              : null;
+            const maxHeight = 42;
+            let segmenter = null;
+            if (typeof Intl !== "undefined" && Intl.Segmenter) {
+              segmenter = new Intl.Segmenter(undefined, { granularity: "grapheme" });
+            }
             for (const el of document.querySelectorAll(".repository .description")) {
               const text = (el.textContent || "").replace(/[\s\u3000\u200B-\u200D\uFEFF]+/g, " ").trim();
               if (!text) {
@@ -125,13 +125,18 @@ jobs:
               }
               const truncatedHead = Array.from(text.slice(0, 1200)).slice(0, 400).join("");
               const hadMore = truncatedHead.length < text.length;
-              el.textContent = hadMore ? truncatedHead + "…" : text;
+              if (hadMore) {
+                el.textContent = truncatedHead + "…";
+              } else {
+                el.textContent = text;
+              }
               if (!hadMore && el.getBoundingClientRect().height <= maxHeight) {
                 continue;
               }
-              const units = segmenter
-                ? Array.from(segmenter.segment(truncatedHead), s => s.segment)
-                : Array.from(truncatedHead);
+              let units = Array.from(truncatedHead);
+              if (segmenter) {
+                units = Array.from(segmenter.segment(truncatedHead), s => s.segment);
+              }
               el.style.width = "416px";
               let lo = 0;
               let hi = units.length;
