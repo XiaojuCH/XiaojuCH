@@ -57,26 +57,26 @@
 
 <!-- profile-refresh: oss-highlights-2026-06-28 -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-601%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-607%20hrs-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                417 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.94 % 
-🌆 Daytime                775 commits         ███████░░░░░░░░░░░░░░░░░░   27.76 % 
-🌃 Evening                977 commits         █████████░░░░░░░░░░░░░░░░   34.99 % 
-🌙 Night                  623 commits         ██████░░░░░░░░░░░░░░░░░░░   22.31 % 
+🌞 Morning                437 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
+🌆 Daytime                778 commits         ███████░░░░░░░░░░░░░░░░░░   27.66 % 
+🌃 Evening                977 commits         █████████░░░░░░░░░░░░░░░░   34.73 % 
+🌙 Night                  621 commits         ██████░░░░░░░░░░░░░░░░░░░   22.08 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   332 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.89 % 
-Tuesday                  527 commits         █████░░░░░░░░░░░░░░░░░░░░   18.88 % 
-Wednesday                389 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
-Thursday                 711 commits         ██████░░░░░░░░░░░░░░░░░░░   25.47 % 
-Friday                   315 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
-Saturday                 277 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.92 % 
-Sunday                   241 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+Monday                   334 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
+Tuesday                  548 commits         █████░░░░░░░░░░░░░░░░░░░░   19.48 % 
+Wednesday                390 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
+Thursday                 708 commits         ██████░░░░░░░░░░░░░░░░░░░   25.17 % 
+Friday                   315 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Saturday                 277 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.85 % 
+Sunday                   241 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
 ```
 
 
@@ -84,23 +84,24 @@ Sunday                   241 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 4 hrs 20 mins       ████████████░░░░░░░░░░░░░   48.06 % 
-Python                   2 hrs 57 mins       ████████░░░░░░░░░░░░░░░░░   32.72 % 
-Other                    1 hr 27 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
-JSON                     14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
-HTML                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
+Markdown                 5 hrs 48 mins       ████████████████░░░░░░░░░   64.05 % 
+Other                    1 hr 31 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
+Python                   1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
+C#                       23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 % 
+Git Config               7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 53 mins       ██████████████████████░░░   87.45 % 
-Antigravity Desktop      45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
-Claude Code              22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+Codex Vscode             3 hrs 51 mins       ███████████░░░░░░░░░░░░░░   42.45 % 
+Antigravity Desktop      2 hrs 9 mins        ██████░░░░░░░░░░░░░░░░░░░   23.81 % 
+VS Code                  1 hr 38 mins        █████░░░░░░░░░░░░░░░░░░░░   18.13 % 
+Claude Code              1 hr 25 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
 
 💻 Operating System: 
-Windows                  9 hrs 1 min         █████████████████████████   100.00 % 
+Windows                  9 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 28/12/2026 05:11:55 UTC
+ Last Updated on 30/12/2026 05:33:23 UTC
 <!--END_SECTION:waka-->
 
 
